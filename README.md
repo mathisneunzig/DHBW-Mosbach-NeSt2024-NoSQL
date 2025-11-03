@@ -1,0 +1,2 @@
+# DHBW-Mosbach-NeSt2024-NoSQL
+NoSQL
